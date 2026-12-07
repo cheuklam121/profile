@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chan Cheuk Lam Carson | Portfolio</title>
+<style>
+  :root{
+    --bg:#ffffff; --panel:#f6f8fa; --text:#1f2328; --muted:#59636e; --line:#d8dee4;
+    --accent:#1f4e79; --accent-soft:#e8f0f8; --tag:#eef1f4;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{ --bg:#0d1117; --panel:#161b22; --text:#e6edf3; --muted:#9198a1; --line:#30363d;
+      --accent:#79b8ff; --accent-soft:#1b2a3a; --tag:#21262d; }
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--text);
+    font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif}
+  a{color:var(--accent);text-decoration:none} a:hover{text-decoration:underline}
+  nav{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--line);z-index:5}
+  nav .wrap{display:flex;gap:20px;align-items:center;overflow-x:auto;padding:12px 16px;max-width:1040px;margin:0 auto}
+  nav .brand{font-weight:700;color:var(--text);white-space:nowrap;margin-right:auto}
+  nav a{white-space:nowrap;font-size:15px}
+  .layout{max-width:1040px;margin:0 auto;padding:32px 16px;display:grid;grid-template-columns:240px 1fr;gap:48px}
+  aside{position:sticky;top:76px;align-self:start}
+  .avatar{width:120px;height:120px;border-radius:50%;background:var(--accent-soft);color:var(--accent);
+    display:flex;align-items:center;justify-content:center;font-size:40px;font-weight:700;margin-bottom:14px;
+    object-fit:cover;border:1px solid var(--line)}
+  aside h2{margin:0;font-size:22px} aside p{margin:6px 0;color:var(--muted);font-size:14px}
+  aside ul{list-style:none;padding:0;margin:14px 0 0;font-size:14px} aside li{margin:6px 0}
+  main section{padding-bottom:28px;margin-bottom:28px;border-bottom:1px solid var(--line)}
+  main section:last-child{border-bottom:0}
+  h1{font-size:34px;line-height:1.2;margin:0 0 6px}
+  h3.sec{font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin:0 0 16px}
+  .lead{font-size:18px;color:var(--muted);margin:0 0 16px}
+  .targets{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 20px;padding:0;list-style:none}
+  .targets li{background:var(--accent-soft);color:var(--accent);padding:4px 12px;border-radius:999px;font-size:14px;font-weight:600}
+  .btns{display:flex;flex-wrap:wrap;gap:10px}
+  .btn{border:1px solid var(--accent);padding:8px 16px;border-radius:6px;font-weight:600;font-size:15px}
+  .btn.primary{background:var(--accent);color:var(--bg)}
+  .item{margin-bottom:22px} .item:last-child{margin-bottom:0}
+  .item-head{display:flex;justify-content:space-between;flex-wrap:wrap;gap:4px 16px}
+  .item h4{margin:0;font-size:17px} .when{color:var(--muted);font-size:14px}
+  .item .role{color:var(--muted);font-size:15px;margin:2px 0 6px}
+  .item ul{margin:6px 0 0;padding-left:20px}
+  .cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px}
+  .card{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:18px;display:flex;flex-direction:column}
+  .card h4{margin:0 0 6px;font-size:17px}
+  .card p{margin:0 0 10px;font-size:15px}
+  .tags{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 10px}
+  .tags span{background:var(--tag);border-radius:4px;padding:2px 8px;font-size:12px;color:var(--muted)}
+  .card .links{margin-top:auto;font-size:14px;display:flex;gap:14px}
+  .skills{display:grid;grid-template-columns:160px 1fr;gap:6px 16px;margin:0}
+  .skills dt{font-weight:600} .skills dd{margin:0}
+  footer{text-align:center;color:var(--muted);font-size:13px;padding:24px 16px;border-top:1px solid var(--line)}
+  @media (max-width:760px){
+    .layout{grid-template-columns:1fr;gap:24px;padding-top:24px}
+    aside{position:static;display:flex;gap:16px;align-items:center;flex-wrap:wrap}
+    .avatar{width:80px;height:80px;font-size:28px;margin:0}
+    aside ul{width:100%;display:flex;flex-wrap:wrap;gap:4px 16px;margin-top:4px} aside li{margin:0}
+    h1{font-size:28px}
+    .skills{grid-template-columns:1fr} .skills dd{margin-bottom:8px}
+  }
+</style>
+</head>
+<body>
+
+<nav><div class="wrap">
+  <a class="brand" href="#top">Chan Cheuk Lam Carson</a>
+  <a href="#experience">Experience</a>
+  <a href="#education">Education</a>
+  <a href="#projects">Projects</a>
+  <a href="#leadership">Leadership</a>
+  <a href="#skills">Skills</a>
+  <a href="#contact">Contact</a>
+</div></nav>
+
+<div class="layout" id="top">
+  <!-- 1. Photo + short profile (sidebar) -->
+  <aside>
+    <img class="avatar" src="profile/assets/images/bio-photo.jpg" alt="Chan Cheuk Lam Carson">
+    <div>
+      <h2>Chan Cheuk Lam Carson</h2>
+      <p>BBA (Accounting &amp; Finance)<br>The University of Hong Kong, 2027</p>
+      <p>Hong Kong</p>
+    </div>
+    <ul>
+      <li><a href="profile/assets/files/cv12.pdf" target="_blank" rel="noopener">Résumé (PDF)</a></li>
+      <li><a href="https://www.linkedin.com/" target="_blank" rel="noopener">LinkedIn</a></li>
+      <li><a href="https://github.com/cheuklam121" target="_blank" rel="noopener">GitHub</a></li>
+      <li><a href="#contact">Email</a></li>
+    </ul>
+  </aside>
+
+  <main>
+    <!-- 2 + 3. Hero line and buttons -->
+    <section>
+      <h1>Hi, I'm Carson.</h1>
+      <p class="lead">Final-year Accounting &amp; Finance student at The University of Hong Kong. Experienced in regulatory conduct supervision, insurance fund operations, and financial data analytics using R, SQL, Excel, and Power BI.</p>
+      <ul class="targets">
+        <li>Audit &amp; Assurance</li>
+        <li>Financial Regulation &amp; Compliance</li>
+        <li>Investment &amp; Data Analytics</li>
+      </ul>
+      <div class="btns">
+        <a class="btn primary" href="profile/assets/files/cv12.pdf" target="_blank" rel="noopener">Download Résumé (PDF)</a>
+        <a class="btn" href="https://www.linkedin.com/" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="btn" href="#contact">Email Me</a>
+      </div>
+    </section>
+
+    <!-- 4. Experience -->
+    <section id="experience">
+      <h3 class="sec">Experience</h3>
+      <div class="item">
+        <div class="item-head"><h4>Insurance Authority — Conduct Supervision, Summer Intern</h4><span class="when">Feb 2026 – Aug 2026</span></div>
+        <ul>
+          <li>Supported the licensing process for insurance intermediaries by reviewing applications, assessing fit-and-proper criteria, and ensuring compliance with statutory requirements under the Insurance Ordinance.</li>
+          <li>Supported licensing compliance monitoring initiatives, including CPD requirement tracking, to uphold professional standards across the insurance distribution channel.</li>
+          <li>Collaborated with senior supervisors on licensing policy matters, gaining in-depth knowledge of Hong Kong's insurance intermediary regulatory framework and conduct supervision.</li>
+        </ul>
+      </div>
+      <div class="item">
+        <div class="item-head"><h4>Zurich Insurance (Hong Kong) — Life Product Team, Summer &amp; Part-Time Intern</h4><span class="when">Jun 2025 – Jan 2026</span></div>
+        <ul>
+          <li>Assisted managers in executing investment fund-related tasks and maintaining investment choices, including fund mergers, terminations, handling corporate actions, and onboarding new funds to the company's ILAS product.</li>
+          <li>Organized and analyzed data from Morningstar to create performance summaries for each fund presented to clients and the public, improving transparency and client satisfaction, while engaging with asset management sales teams.</li>
+          <li>Supported compliance and due diligence processes, ensuring adherence to regulatory standards and reducing compliance risks.</li>
+        </ul>
+      </div>
+      <div class="item">
+        <div class="item-head"><h4>MUJI (Hong Kong) Co., Ltd — Part-Time Sales Associate</h4><span class="when">Feb 2024 – Feb 2025</span></div>
+        <ul>
+          <li>Collaborated with team members and store management to achieve sales goals and deliver a seamless customer experience.</li>
+          <li>Developed thorough product knowledge across promotions and special events to enhance customer interactions.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Education -->
+    <section id="education">
+      <h3 class="sec">Education</h3>
+      <div class="item">
+        <div class="item-head"><h4>The University of Hong Kong</h4><span class="when">Sep 2023 – Jul 2027</span></div>
+        <div class="role">Bachelor of Business Administration in Accounting and Finance</div>
+        <ul>
+          <li><strong>Related coursework:</strong> Financial Accounting, Management Accounting, Information Management, Investment Portfolio Management, Financial Markets, Real Estate Finance.</li>
+        </ul>
+      </div>
+      <div class="item">
+        <div class="item-head"><h4>University of York</h4><span class="when">Exchange Study</span></div>
+        <ul>
+          <li><strong>Related coursework:</strong> Auditing, Leadership, Management.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 5. Projects -->
+    <section id="projects">
+      <h3 class="sec">Projects</h3>
+      <div class="cards">
+        <article class="card">
+          <h4>Board Governance &amp; Earnings Quality</h4>
+          <div class="tags"><span>R</span><span>tidyverse</span><span>WRDS</span><span>panel regression</span></div>
+          <p>Evaluated how board independence, director option compensation, and multiple directorships affect accruals quality, ROA, and 12-month cumulative abnormal returns across U.S. public firms.</p>
+          <div class="links"><a href="https://github.com/cheuklam121" target="_blank" rel="noopener">Code on GitHub</a></div>
+        </article>
+        <article class="card">
+          <h4>ILAS Fund Performance &amp; Morningstar Analytics</h4>
+          <div class="tags"><span>Excel</span><span>Morningstar</span><span>Fund Operations</span></div>
+          <p>Aggregated and analyzed Morningstar fund performance datasets to produce client-facing performance summaries and support ILAS fund onboarding and due diligence.</p>
+          <div class="links"><a href="#experience">Internship Context</a></div>
+        </article>
+        <article class="card">
+          <h4>Financial &amp; Portfolio Modeling</h4>
+          <div class="tags"><span>Excel</span><span>R</span><span>SQL</span><span>Power BI</span></div>
+          <p>Built quantitative valuation models, Monte Carlo simulations, and risk-return portfolio analyses applying financial accounting and investment management frameworks.</p>
+          <div class="links"><a href="https://github.com/cheuklam121" target="_blank" rel="noopener">Code on GitHub</a></div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 6. Leadership -->
+    <section id="leadership">
+      <h3 class="sec">Leadership &amp; Extracurriculars</h3>
+      <div class="item">
+        <div class="item-head"><h4>Financial Secretary, LifePlanet (Student Association, HKU)</h4><span class="when">University</span></div>
+        <ul>
+          <li>Managed all financial matters, budgeting, and accounting records for the student association.</li>
+          <li>Participated in and organized community animal volunteering activities.</li>
+        </ul>
+      </div>
+      <div class="item">
+        <div class="item-head"><h4>External Vice President, Students' Union</h4><span class="when">Secondary School</span></div>
+      </div>
+    </section>
+
+    <!-- 7. Skills -->
+    <section id="skills">
+      <h3 class="sec">Skills</h3>
+      <dl class="skills">
+        <dt>Data &amp; Coding</dt><dd>R, SQL, Power BI, Excel (Financial planning and modeling)</dd>
+        <dt>Tools &amp; Licences</dt><dd>Chinese Word Processing, Hong Kong Driving Licence (Class 1 &amp; 2)</dd>
+        <dt>Languages</dt><dd>Cantonese (Fluent), English (Fluent), Mandarin (Fluent)</dd>
+      </dl>
+    </section>
+
+    <!-- 8. Contact -->
+    <section id="contact">
+      <h3 class="sec">Contact</h3>
+      <p>I'm seeking graduate opportunities starting in 2027. Feel free to reach me by email or phone:</p>
+      <ul>
+        <li><strong>University Email:</strong> <a href="mailto:ccheukk@connect.hku.hk">ccheukk@connect.hku.hk</a></li>
+        <li><strong>Personal Email:</strong> <a href="mailto:ccheukl.121@gmail.com">ccheukl.121@gmail.com</a></li>
+        <li><strong>Phone:</strong> <a href="tel:+85259414494">+852 5941 4494</a></li>
+      </ul>
+    </section>
+  </main>
+</div>
+
+<footer>Built with GitHub Pages. Last updated December 2026.</footer>
+</body>
+</html>
